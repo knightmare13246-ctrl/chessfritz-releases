@@ -1,22 +1,22 @@
 <p align="center">
-  <img src="docs/logo.svg" width="84" alt="ChessFritz logo">
+  <img src="docs/logo.svg" width="84" alt="Nimzora Chess logo">
 </p>
 
-<h1 align="center">ChessFritz</h1>
+<h1 align="center">Nimzora Chess</h1>
 
 <p align="center"><b>A free chess workstation for Windows.</b><br>
 Stockfish, Lc0 and Maia analysis, game review, big databases, puzzles and a talking coach.<br>
 Runs entirely on your PC. No account, no subscription.</p>
 
 <p align="center">
-  <a href="../../releases/latest"><img alt="Download for Windows" src="https://img.shields.io/github/v/release/knightmare13246-ctrl/chessfritz-releases?label=Download%20for%20Windows&style=for-the-badge&color=2f86ff"></a>
-  <a href="https://chessfritz.pages.dev"><img alt="Website" src="https://img.shields.io/badge/Website-chessfritz.pages.dev-0b1220?style=for-the-badge"></a>
+  <a href="../../releases/latest"><img alt="Download for Windows" src="https://img.shields.io/github/v/release/knightmare13246-ctrl/nimzora-chess-releases?label=Download%20for%20Windows&style=for-the-badge&color=2f86ff"></a>
+  <a href="https://nimzora-chess.pages.dev"><img alt="Website" src="https://img.shields.io/badge/Website-nimzora-chess.pages.dev-0b1220?style=for-the-badge"></a>
   <a href="https://discord.gg/RWm7hHZk8m"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
 </p>
 
-<p align="center"><img src="docs/review-kasparov-47.webp" alt="ChessFritz Game Review: Kasparov's 24.Rxd4 against Topalov marked Brilliant"></p>
+<p align="center"><img src="docs/review-kasparov-47.webp" alt="Nimzora Chess Game Review: Kasparov's 24.Rxd4 against Topalov marked Brilliant"></p>
 
-ChessFritz is a free alternative to ChessBase and Fritz for analysing your games, building opening knowledge and training. It started as a research project: can a free desktop app explain chess as well as the paid ones? We trained our own models, built our own analysis features, and measured each on held-out tests. See the [website](https://chessfritz.pages.dev) for the details and the [feature comparison](https://chessfritz.pages.dev/compare/).
+Nimzora Chess is a free alternative to ChessBase for analysing your games, building opening knowledge and training. It started as a research project: can a free desktop app explain chess as well as the paid ones? We trained our own models, built our own analysis features, and measured each on held-out tests. See the [website](https://nimzora-chess.pages.dev) for the details and the [feature comparison](https://nimzora-chess.pages.dev/compare/).
 
 ## What you get
 
@@ -45,7 +45,7 @@ ChessFritz is a free alternative to ChessBase and Fritz for analysing your games
 
 ## Download
 
-Get the latest installer from the [Releases page](../../releases/latest): `ChessFritz_<version>_x64-setup.exe`.
+Get the latest installer from the [Releases page](../../releases/latest): `NimzoraChess_<version>_x64-setup.exe`.
 
 - Windows 10 or 11, 64-bit
 - About 1.1 GB to download, more once installed (engines, neural nets and a private browser runtime are included, so nothing else needs installing)
@@ -54,19 +54,19 @@ Get the latest installer from the [Releases page](../../releases/latest): `Chess
 
 ## Updates
 
-After installing, ChessFritz checks for updates by itself. When a new version is out, an **Update** button appears in the sidebar. An update downloads only the parts that changed, usually a few MB, and you can switch automatic checks off in Settings → Updates.
+After installing, Nimzora Chess checks for updates by itself. When a new version is out, an **Update** button appears in the sidebar. An update downloads only the parts that changed, usually a few MB, and you can switch automatic checks off in Settings → Updates.
 
 ## Checking the download
 
 Each release lists the installer's SHA-256 checksum. In PowerShell:
 
 ```powershell
-Get-FileHash .\ChessFritz_0.1.8_x64-setup.exe
+Get-FileHash .\NimzoraChess_<version>_x64-setup.exe
 ```
 
 ## Community
 
-Questions, bugs and ideas are welcome: open an [issue](../../issues) or join the [Discord](https://discord.gg/RWm7hHZk8m). If ChessFritz helps you, a star on this repository helps other players find it.
+Questions, bugs and ideas are welcome: open an [issue](../../issues) or join the [Discord](https://discord.gg/RWm7hHZk8m). If Nimzora Chess helps you, a star on this repository helps other players find it.
 
 ## Third-party components
 
